@@ -194,6 +194,9 @@ all languages.
 * The [Amazon Kinesis Forum][kinesis-forum]
 
 ## Release Notes
+### Release (3.2.1 - December 17, 2026)
+* [#137](https://github.com/awslabs/amazon-kinesis-client-ruby/pull/137) Upgrade amazon-kinesis-client to 3.5.4 and regenerate pom.xml from the runtime dependencies of amazon-kinesis-client-multilang 3.5.4
+
 ### Release (3.2.0 - October 23, 2026)
 * [#134](https://github.com/awslabs/amazon-kinesis-client-ruby/pull/134)
   * Upgrade amazon-kinesis-client from 3.1.3 to 3.5.3
